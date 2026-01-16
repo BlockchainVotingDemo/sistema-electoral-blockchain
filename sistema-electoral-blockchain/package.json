@@ -10,7 +10,7 @@
     "react-dom": "^16.8.6",
     "react-notifications-component": "^1.1.1",
     "react-router-dom": "^5.0.1",
-    "react-scripts": "3.0.1",
+    "react-scripts": "5.0.1",
     "toasted-notes": "^2.1.6",
     "truffle-assertions": "^0.9.1",
     "web3": "^1.0.0-beta.46"
