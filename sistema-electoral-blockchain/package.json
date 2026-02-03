@@ -13,7 +13,7 @@
     "react-scripts": "3.0.1",
     "toasted-notes": "^2.1.6",
     "truffle-assertions": "^0.9.1",
-    "web3": "^1.0.0-beta.46"
+    "web3": "^1.10.4"
   },
   "scripts": {
     "start": "react-scripts start",
